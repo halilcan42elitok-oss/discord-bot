@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: discord-bot
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: TOKEN
+        sync: false
+      - key: CLIENT_ID
+        sync: false
+      - key: GUILD_ID
+        sync: false
+      - key: YOUTUBE_COOKIE
+        sync: false
+      - key: KEEPALIVE_URL
+        sync: false
+      - key: KAYITSIZ_ROLE
+        value: Kayıtsız
+      - key: UYE_ROLE
+        value: Üye
+      - key: SET_NICKNAME
+        value: "true"
+      - key: MIN_YAS
+        value: "13"
+      - key: MAX_YAS
+        value: "99"
